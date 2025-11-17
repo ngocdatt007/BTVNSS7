@@ -1,0 +1,1 @@
+SELECT * FROM du_lieu_san_pham.san_pham;
